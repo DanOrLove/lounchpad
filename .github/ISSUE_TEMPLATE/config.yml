@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Сообщить об уязвимости (приватно)
+    url: https://github.com/DanOrLove/lounchpad/security/advisories/new
+    about: Не создавайте публичный issue для проблем безопасности — используйте GitHub Security Advisories.
+  - name: Установка, горячие клавиши и сборка
+    url: https://github.com/DanOrLove/lounchpad#readme
+    about: README отвечает на большинство вопросов до создания issue.

@@ -1,0 +1,44 @@
+name: Предложение функции
+description: Идея, которая сделает Lunchpad удобнее
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Опишите задачу, а не только решение: так проще понять, что именно нужно.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Проблема
+      description: "Что сейчас неудобно и в какой ситуации."
+      placeholder: "Когда я ... приходится ..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Предложение
+      description: "Как это могло бы работать в лаунчере."
+      placeholder: "Было бы удобно, если..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Альтернативы
+      description: "Как вы обходитесь сейчас и какие варианты рассматривали."
+
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Платформа
+      options:
+        - Apple Silicon
+        - Intel
+        - Обе
+    validations:
+      required: true
